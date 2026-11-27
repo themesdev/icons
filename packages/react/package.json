@@ -1,0 +1,44 @@
+{
+  "name": "@themesdev/icons-react",
+  "description": "150 React icons in the themes.dev Corner style. Drop-in for lucide-react: same names and props.",
+  "version": "0.1.1",
+  "license": "MIT",
+  "author": "themes.dev",
+  "homepage": "https://themes.dev/icons/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/themesdev/icons.git"
+  },
+  "bugs": {
+    "url": "https://github.com/themesdev/icons/issues"
+  },
+  "keywords": [
+    "icons",
+    "svg",
+    "lucide",
+    "icon-pack",
+    "themes.dev",
+    "react",
+    "lucide-react"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "LICENSE",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "react": ">=16.8"
+  }
+}

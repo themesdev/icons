@@ -1,0 +1,41 @@
+{
+  "name": "@themesdev/icons",
+  "description": "150 SVG icons in the themes.dev Corner style. Same names as Lucide.",
+  "version": "0.1.1",
+  "license": "MIT",
+  "author": "themes.dev",
+  "homepage": "https://themes.dev/icons/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/themesdev/icons.git"
+  },
+  "bugs": {
+    "url": "https://github.com/themesdev/icons/issues"
+  },
+  "keywords": [
+    "icons",
+    "svg",
+    "lucide",
+    "icon-pack",
+    "themes.dev"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./icons/*": "./icons/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "icons",
+    "LICENSE",
+    "README.md"
+  ]
+}
