@@ -6,6 +6,14 @@
 
 Browse, search and copy every icon at **[themes.dev/icons](https://themes.dev/icons/)**.
 
+<p>
+  <a href="https://github.com/themesdev/icons/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/themesdev/icons?style=flat-square"></a>
+  <a href="https://www.npmjs.com/package/@themesdev/icons-react"><img alt="npm" src="https://img.shields.io/npm/v/@themesdev/icons-react?style=flat-square"></a>
+  <a href="LICENSE"><img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-black?style=flat-square"></a>
+</p>
+
+If the set saves you a trip to the icon library, a star on this repo helps other people find it.
+
 ## Install
 
 | Package | What you get |
@@ -54,3 +62,9 @@ Animated versions (pure CSS, no JavaScript, reduced motion respected) are part o
 MIT © themes.dev. Icon names follow Lucide (ISC); the drawings are our own.
 
 This repository is published from the themes.dev build; issues and icon requests are welcome.
+
+## More from themes.dev
+
+- [themesdev/ui](https://github.com/themesdev/ui): free shadcn/ui blocks, page templates and components, one command to install, no account.
+- [themesdev/mcp](https://github.com/themesdev/mcp): search and install them from Cursor or Claude Code.
+- [Recto](https://github.com/themesdev/recto-astro): a free blog template for Astro and Sanity.
